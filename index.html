@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday Arushi</title>
+
+<style>
+
+body{
+font-family:sans-serif;
+text-align:center;
+margin:0;
+padding:0;
+background:linear-gradient(45deg,#ff9a9e,#fad0c4);
+color:white;
+}
+
+.page{
+display:none;
+padding-top:120px;
+height:100vh;
+}
+
+.active{
+display:block;
+}
+
+button{
+padding:15px 30px;
+font-size:20px;
+border:none;
+border-radius:10px;
+background:#ff4b5c;
+color:white;
+cursor:pointer;
+}
+
+h1{
+font-size:50px;
+}
+
+.balloon{
+position:absolute;
+bottom:-100px;
+font-size:40px;
+animation:fly 6s linear infinite;
+}
+
+@keyframes fly{
+0%{bottom:-100px}
+100%{bottom:110%}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+
+<div class="page active" id="page1">
+
+<h1>🎉 Happy Birthday Arushi 🎉</h1>
+
+<p>I made a small surprise for you ❤️</p>
+
+<button onclick="nextPage(2)">Open Gift 🎁</button>
+
+</div>
+
+<!-- PAGE 2 -->
+
+<div class="page" id="page2" style="background:black">
+
+<h1>Happy Birthday Arushi 🎂</h1>
+
+<p>You are very special ❤️</p>
+
+<div class="balloon" style="left:20%">🎈</div>
+<div class="balloon" style="left:40%">🎈</div>
+<div class="balloon" style="left:60%">🎈</div>
+<div class="balloon" style="left:80%">🎈</div>
+
+<br><br>
+
+<button onclick="nextPage(3)">Final Surprise</button>
+
+</div>
+
+<!-- PAGE 3 -->
+
+<div class="page" id="page3" style="background:linear-gradient(45deg,#a18cd1,#fbc2eb)">
+
+<h1>Dear Arushi 💖</h1>
+
+<p style="font-size:22px;width:70%;margin:auto">
+On your special day I just want to say that you are amazing.
+May your life be filled with happiness, love and beautiful moments.
+Keep smiling always.
+</p>
+
+<h2>🎂 Happy Birthday Arushi 🎂</h2>
+
+</div>
+
+<script>
+
+function nextPage(num){
+
+document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
+
+document.getElementById("page"+num).classList.add("active");
+
+}
+
+</script>
+
+</body>
+</html>
